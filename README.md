@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey folks, I'm FearlessGarnetManul 💡
 
-<!--
-**FearlessGarnetManul/FearlessGarnetManul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer by day, tinkerer by night. Self-taught programmer.
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- databases
+- open source
+- debugging
+
+### Beyond code
+
+- Into comics and hot sauce
+- Will happily debate editor themes
+
+### Tech I use
+
+- SQL
+- JavaScript & React
+- Swift
+- C++ & Python
+- Zig
+
+### Who am I
+
+- 🌱 Learning Indonesian and English
+- 🔭 Currently building a local-first app
+
+_That's all for now — have a great day._
